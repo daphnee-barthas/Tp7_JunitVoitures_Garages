@@ -11,7 +11,7 @@ import java.util.*;
 /**
  * Représente une voiture qui peut être stationnée dans des garages.
  */
-@RequiredArgsConstructor
+@RequiredArgsConstructor 
 @ToString
 public class Voiture {
 
@@ -103,5 +103,3 @@ public class Voiture {
 			}
 		}
 	}
-
-}
